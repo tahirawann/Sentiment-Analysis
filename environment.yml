@@ -1,0 +1,46 @@
+name: myenv2
+channels:
+  - conda-forge
+  - anaconda
+  - defaults
+dependencies:
+  - certifi=2021.5.30=py36haa95532_0
+  - click=8.0.3=pyhd3eb1b0_0
+  - dataclasses=0.8=pyh4f3eec9_6
+  - flask=1.1.2=pyhd3eb1b0_0
+  - flask-wtf=0.14.2=py36_1
+  - intel-openmp=2023.0.0=h59b6b97_25923
+  - itsdangerous=2.0.1=pyhd3eb1b0_0
+  - jinja2=2.11.3=pyhd3eb1b0_0
+  - joblib=1.0.1=pyhd3eb1b0_0
+  - libblas=3.9.0=16_win64_mkl
+  - libcblas=3.9.0=16_win64_mkl
+  - liblapack=3.9.0=16_win64_mkl
+  - m2w64-gcc-libgfortran=5.3.0=6
+  - m2w64-gcc-libs=5.3.0=7
+  - m2w64-gcc-libs-core=5.3.0=7
+  - m2w64-gmp=6.1.0=2
+  - m2w64-libwinpthread-git=5.0.0.4634.697f757=2
+  - markupsafe=2.0.1=py36h2bbff1b_0
+  - mkl=2022.1.0=h6a75c08_874
+  - msys2-conda-epoch=20160418=1
+  - numpy=1.19.5=py36h4b40d73_2
+  - pandas=0.25.0=py36ha925a31_0
+  - pip=21.2.2=py36haa95532_0
+  - python=3.6.0=2
+  - python-dateutil=2.8.2=pyhd3eb1b0_0
+  - python_abi=3.6=2_cp36m
+  - pytz=2021.3=pyhd3eb1b0_0
+  - scikit-learn=0.24.2=py36h5a2dbc3_1
+  - scipy=1.5.3=py36h27d303f_1
+  - setuptools=58.0.4=py36haa95532_0
+  - six=1.16.0=pyhd3eb1b0_1
+  - tbb=2021.7.0=h59b6b97_0
+  - threadpoolctl=2.2.0=pyh0d69192_0
+  - vc=14.2=h21ff451_1
+  - vs2015_runtime=14.27.29016=h5e58377_2
+  - werkzeug=0.16.1=py_0
+  - wheel=0.37.1=pyhd3eb1b0_0
+  - wincertstore=0.2=py36h7fe50ca_0
+  - wtforms=2.2=py36_0
+prefix: C:\Users\DELL\miniconda3\envs\myenv2
